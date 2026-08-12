@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Clever.ChargeTags.Domain", "Clever.ChargeTags.Domain\Clever.ChargeTags.Domain.csproj", "{21CD03AB-A35B-4A25-8CE9-53A000C172FA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Clever.ChargeTags.Infrastructure", "Clever.ChargeTags.Infrastructure\Clever.ChargeTags.Infrastructure.csproj", "{16712A99-60CB-4E46-B96F-993711BC74D6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Clever.ChargeTags.Tests", "Clever.ChargeTags.Tests\Clever.ChargeTags.Tests.csproj", "{C7FB4F78-A708-469C-901A-A3592737E275}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Clever.ChargeTags.Api", "Clever.ChargeTags.Api\Clever.ChargeTags.Api.csproj", "{CCF35558-0A93-4BDE-8207-1C23F5083530}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{21CD03AB-A35B-4A25-8CE9-53A000C172FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{21CD03AB-A35B-4A25-8CE9-53A000C172FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{21CD03AB-A35B-4A25-8CE9-53A000C172FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{21CD03AB-A35B-4A25-8CE9-53A000C172FA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16712A99-60CB-4E46-B96F-993711BC74D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16712A99-60CB-4E46-B96F-993711BC74D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16712A99-60CB-4E46-B96F-993711BC74D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16712A99-60CB-4E46-B96F-993711BC74D6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7FB4F78-A708-469C-901A-A3592737E275}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7FB4F78-A708-469C-901A-A3592737E275}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7FB4F78-A708-469C-901A-A3592737E275}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7FB4F78-A708-469C-901A-A3592737E275}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CCF35558-0A93-4BDE-8207-1C23F5083530}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CCF35558-0A93-4BDE-8207-1C23F5083530}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CCF35558-0A93-4BDE-8207-1C23F5083530}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CCF35558-0A93-4BDE-8207-1C23F5083530}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
